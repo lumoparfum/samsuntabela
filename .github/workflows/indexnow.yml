@@ -67,7 +67,8 @@ jobs:
             echo "degisti=no" >> "$GITHUB_OUTPUT"
           else
             git commit -m "Sitemap lastmod otomatik guncellendi [skip ci]"
-            git push
+            # Galeri uret ayni anda commit atabilir; once uzaktakini al, sonra gonder
+            for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
             echo "degisti=yes" >> "$GITHUB_OUTPUT"
           fi
 
