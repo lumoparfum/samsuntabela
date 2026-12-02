@@ -2,7 +2,7 @@
 #   1) galeri.json'dan index.html galeri blogu + sitemap gorselleri uretilir,
 #      yeni kaynak fotolar WebP'ye cevrilir (scripts/galeri-uret.py)
 #   2) sitemap lastmod = bugun, degisiklikler commitlenir
-#   3) Bing + Yandex'e IndexNow bildirimi, GitHub Pages yeniden yayin
+#   3) Bing + Yandex'e IndexNow bildirimi; yayin Yayin workflow'unda (yayin.yml)
 name: Galeri uret
 
 on:
@@ -62,9 +62,3 @@ jobs:
       - name: IndexNow (Bing + Yandex)
         if: steps.commit.outputs.degisti == 'yes'
         run: python scripts/indexnow-bildir.py index.html
-
-      - name: GitHub Pages yeniden yayinla
-        if: steps.commit.outputs.degisti == 'yes'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

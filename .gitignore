@@ -4,3 +4,5 @@ scripts/qa/audit/
 scripts/qa/package-lock.json
 .playwright-mcp/
 __pycache__/
+_site/
+scripts/yayin/node_modules/

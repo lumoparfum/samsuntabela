@@ -1,0 +1,59 @@
+# Siteyi yayinlar. Kaynak repo degismez; yayina kucultulmus kopya (_site/) gider:
+#   1) scripts/yayin/derle.mjs  -> yorumlar silinir, HTML/CSS/JS kucultulur, ic dosyalar (scripts/, .github/, README) disarida kalir
+#   2) scripts/yayin/kontrol.mjs -> her sayfanin baslik/meta/JSON-LD/metin/link/gorselleri kaynakla birebir ayni mi,
+#      yorum ya da ic ad kaldi mi; sorun varsa YAYIN DURUR, canlidaki son surum aynen kalir
+#   3) GitHub Pages'e yuklenir
+# Ne zaman: her push'tan sonra calisan SEO bildirim / Galeri uret / Kur guncelle bittiginde (boylece onlarin
+# geri commitledigi sitemap/galeri/kur da yayina girer). Elle: Actions > Yayin > Run workflow
+name: Yayin
+
+on:
+  workflow_run:
+    workflows: ["SEO bildirim", "Galeri uret", "Kur guncelle"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/yayin/package-lock.json
+
+      - name: Bagimliliklar
+        run: npm ci --prefix scripts/yayin --no-audit --no-fund
+
+      - name: Derle
+        run: node scripts/yayin/derle.mjs
+
+      - name: Kapi kontrolu
+        run: node scripts/yayin/kontrol.mjs
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Yayinla
+        id: deploy
+        uses: actions/deploy-pages@v4

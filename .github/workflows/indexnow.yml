@@ -1,8 +1,7 @@
 # Her yuklemede (push) degisen kok HTML sayfalarini:
 #   1) IndexNow ile Bing + Yandex'e aninda bildirir
 #   2) sitemap.xml'de lastmod = bugun yapar, geri commitler (Google bunu okur)
-#   3) GitHub Pages'in yeniden yayinlanmasini ister (token ile atilan commit
-#      Pages'i kendiliginden tetiklemez)
+#   3) Yayin bu workflow bitince yayin.yml ile yapilir (kucultulmus kopya)
 # Elle calistirmak icin: Actions sekmesi > SEO bildirim > Run workflow
 name: SEO bildirim
 
@@ -71,9 +70,3 @@ jobs:
             for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
             echo "degisti=yes" >> "$GITHUB_OUTPUT"
           fi
-
-      - name: GitHub Pages yeniden yayinla
-        if: steps.sitemap.outputs.degisti == 'yes'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

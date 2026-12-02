@@ -1,0 +1,12 @@
+{
+  "name": "samsuntabela-yayin",
+  "private": true,
+  "type": "module",
+  "description": "Yayin derlemesi: kaynak degismez, _site/ kopyasinda yorumlar silinir, HTML/CSS/JS kucultulur, icerik karsilastirmasi gecmezse yayin durur.",
+  "scripts": { "derle": "node derle.mjs && node kontrol.mjs" },
+  "dependencies": {
+    "esbuild": "0.24.0",
+    "html-minifier-terser": "7.2.0",
+    "node-html-parser": "6.1.13"
+  }
+}
