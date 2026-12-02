@@ -97,7 +97,7 @@ CSS = """
         html body .ref-sayilar li { font-size: 15px; color: #6e6e73; }
         html body .ref-sayilar strong { display: block; font-size: 28px; font-weight: 800; color: #1d1d1f; letter-spacing: -.02em; }
         html body .ref-isler { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin: 0 0 24px; }
-        html body .ref-isler figure { margin: 0; background: #f5f5f7; border-radius: 14px; overflow: hidden; }
+        html body .ref-isler figure { margin: 0; background: #fff; border: 1px solid #e5e5ea; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
         html body .ref-isler a { display: block; color: inherit; text-decoration: none; }
         html body .ref-isler img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
         html body .ref-isler figcaption { padding: 12px 14px 14px; font-size: 15px; line-height: 1.35; }
@@ -111,20 +111,25 @@ CSS = """
         html body .ref-grup ul { list-style: none; margin: 0; padding: 0; columns: 3; column-gap: 32px; }
         html body .ref-grup li { break-inside: avoid; padding: 7px 0; font-size: 16px; line-height: 1.4; color: #1d1d1f; border-bottom: 1px solid #f0f0f2; }
         html body .ref-grup li small { color: #6e6e73; font-size: 14px; }
-        html body .ref-alt { margin: 40px 0 0; padding: 28px; background: #f5f5f7; border-radius: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+        html body .ref-alt { margin: 40px 0 0; padding: 28px; background: #fff; border: 1px solid #e5e5ea; border-radius: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
         html body .ref-alt p { margin: 0; font-size: 17px; color: #1d1d1f; max-width: 620px; line-height: 1.5; }
         html body .ref-alt a.wa { display: inline-flex; align-items: center; gap: 9px; height: 46px; padding: 0 22px; border-radius: 999px; background: #ccff00; color: #000; font-weight: 600; text-decoration: none; }
         html body .ref-dipnot { font-size: 13px; color: #8e8e93; margin: 20px 0 0; }
         @media (max-width: 768px) {
             html body .ref-sayfa { padding-top: calc(var(--nav-h, 70px) + 24px); }
             html body .ref-ust p { font-size: 16px; }
-            html body .ref-isler { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: 0 -20px 20px; padding: 0 20px 4px; scrollbar-width: none; }
+            html body .ref-isler { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 20px; gap: 12px; margin: 0 -20px 20px; padding: 2px 20px 6px; scrollbar-width: none; }
             html body .ref-isler::-webkit-scrollbar { display: none; }
-            html body .ref-isler figure { flex: 0 0 72%; scroll-snap-align: start; }
+            html body .ref-isler { align-items: flex-start; }
+            html body .ref-isler figure { flex: 0 0 78%; scroll-snap-align: start; }
+            html body .ref-isler figcaption strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+            html body .ref-isler figcaption span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
             html body .ref-isler figcaption { padding: 10px; font-size: 14px; }
             html body .ref-isler figcaption span { font-size: 13px; }
             html body .ref-grup { padding: 32px 0 24px; }
             html body .ref-grup ul { columns: 1; }
+            html body .ref-grup h2 { font-size: 1.15rem; }
+            html body .ref-alt { padding: 22px; }
         }
     </style>"""
 

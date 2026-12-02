@@ -54,8 +54,8 @@ CSS = f"""
         html body .ilce-isler {{ background: #ffffff; padding: 56px 20px 8px; border-top: 1px solid #e5e5ea; }}
         html body .ilce-isler .sss-ic {{ max-width: 1100px; }}
         html body .ilce-isler h2 {{ color: #1d1d1f; font-size: 1.6rem; font-weight: 800; letter-spacing: -.01em; margin: 0 0 20px; text-transform: none; border: 0; padding: 0; text-align: left; }}
-        html body .ilce-isler-izgara {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }}
-        html body .ilce-isler figure {{ margin: 0; background: #f5f5f7; border-radius: 14px; overflow: hidden; }}
+        html body .ilce-isler-izgara {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; align-items: start; }}
+        html body .ilce-isler figure {{ margin: 0; background: #fff; border: 1px solid #e5e5ea; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.05); }}
         html body .ilce-isler img {{ width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; border: 0; }}
         html body .ilce-isler figcaption {{ padding: 12px 14px 14px; font-size: 15px; line-height: 1.35; }}
         html body .ilce-isler figcaption strong {{ display: block; color: #1d1d1f; font-weight: 700; }}

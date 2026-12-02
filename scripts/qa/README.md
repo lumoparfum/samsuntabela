@@ -10,6 +10,7 @@ node denetim.mjs               # 15 sayfa x 3 ekran: JS, 4xx, kırık görsel, t
 node etkilesim.mjs             # galeri filtre/arama/lightbox, pencereler, panel
 node numara.mjs                # her sayfada yalnız 905322204649
 node baski-gorsel.mjs          # baski/ alt sitesi
+node iphone.mjs <url>          # iPhone WebKit: tasma, kart bosluğu, kucuk yazi (npx playwright install webkit bir kez)
 node ekran-goruntusu.mjs <url> <etiket>
 ```
 Ek olarak W3C: `curl -s -H "Content-Type: text/html; charset=utf-8" --data-binary @index.html "https://validator.w3.org/nu/?out=json"` → `error` sayısı 0 olmalı.

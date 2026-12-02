@@ -98,11 +98,11 @@ CSS = f"""
         html body #iletisim dl.kunye dt {{ color: #6e6e73; font-size: 14px; }}
         html body #iletisim dl.kunye dd {{ margin: 0; color: #1d1d1f; font-size: 15px; }}
         html body #iletisim dl.kunye dd.rakam {{ font-variant-numeric: tabular-nums slashed-zero; letter-spacing: .01em; }}
-        html body .hizmet-agi {{ display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 24px; padding: 22px 20px; background: #f5f5f7; border-top: 1px solid #e5e5ea; }}
+        html body .hizmet-agi {{ display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 24px; padding: 22px 20px; background: #fff; border-top: 1px solid #e5e5ea; }}
         html body .hizmet-agi span {{ color: #6e6e73; font-size: 13px; font-weight: 600; }}
         html body .hizmet-agi a {{ color: #1d1d1f; font-weight: 600; font-size: 15px; text-decoration: none; padding: 6px 0; }}
         html body .hizmet-agi a:hover {{ color: #4f6b00; }}
-        html body .footer-bottom {{ background: #f5f5f7 !important; border-top: 1px solid #e5e5ea !important; }}
+        html body .footer-bottom {{ background: #fff !important; border-top: 1px solid #e5e5ea !important; }}
         html body .footer-bottom p, html body .footer-bottom a, html body .footer-bottom-links a {{ color: #6e6e73 !important; }}
         @media (max-width: 768px) {{
             html body #iletisim.iletisim-ortak {{ grid-template-columns: 1fr; gap: 40px; padding: 48px 20px 40px; }}
