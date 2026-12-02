@@ -64,37 +64,35 @@
   ],
   "fotolar": [
     {
-      "dosya": "anzel-egitim-kurumlari-isikli-totem-imalati.webp",
-      "baslik": "Anzel Eğitim Kurumları",
-      "altyazi": "Işıklı Totem İmalatı",
-      "alt": "Anzel Eğitim Kurumları ışıklı totem tabelasının Bafra atölyemizde kompozit gövde ve LED harflerle imalatı",
+      "dosya": "liv-hospital-paslanmaz-kutu-harf.webp",
+      "baslik": "Liv Hospital",
+      "altyazi": "Paslanmaz Kutu Harf",
+      "alt": "Liv Hospital Samsun Işıklı Kutu Harf Tabela",
       "kategoriler": [
-        "totem",
-        "imalat"
+        "kutu-harf"
       ],
-      "etiketler": "anzel egitim kurumlari isikli totem imalat atolye kompozit led okul dershane"
+      "etiketler": "liv hospital hastane paslanmaz kutu harf isikli saglik"
     },
     {
-      "dosya": "anzel-egitim-kurumlari-totem-sevkiyati.webp",
-      "baslik": "Anzel Eğitim Kurumları",
-      "altyazi": "Totem Sevkiyatı",
-      "alt": "Anzel Eğitim Kurumları totem tabelasının montaj için kendi aracımızla sevkiyatı",
+      "dosya": "medibafra-hastanesi-cephe-giydirme.webp",
+      "baslik": "Medibafra Hastanesi",
+      "altyazi": "Cephe & Kutu Harf",
+      "alt": "Medibafra Hastanesi Cephe Giydirme ve Kutu Harf Uygulaması",
       "kategoriler": [
-        "totem",
-        "imalat"
+        "cephe",
+        "kutu-harf"
       ],
-      "etiketler": "anzel egitim kurumlari totem sevkiyat montaj arac"
+      "etiketler": "medibafra hastane cephe giydirme kompozit kutu harf bafra"
     },
     {
-      "dosya": "atakum-kompozit-totem-montaji.webp",
-      "baslik": "Atakum Totem Montajı",
-      "altyazi": "Kompozit Totem Kurulumu",
-      "alt": "Atakum'da kompozit kaplı totem tabelanın ekibimiz tarafından yerinde montajı",
+      "dosya": "sinop-devlet-hastanesi-isikli-kutu-harf.webp",
+      "baslik": "Sinop Atatürk Devlet Hastanesi",
+      "altyazi": "Işıklı Kutu Harf",
+      "alt": "Sinop Atatürk Devlet Hastanesi Işıklı Kutu Harf Tabela",
       "kategoriler": [
-        "totem",
-        "imalat"
+        "kutu-harf"
       ],
-      "etiketler": "atakum totem montaj kompozit kurulum ekip samsun"
+      "etiketler": "sinop devlet hastanesi isikli kutu harf kirmizi led gece"
     },
     {
       "dosya": "samsun-devlet-opera-hissedilebilir-yuzey-giris.webp",
@@ -106,6 +104,122 @@
         "yonlendirme"
       ],
       "etiketler": "samsun devlet opera balesi hissedilebilir yuzey gorme engelli kilavuz iz zemin kamu erisilebilirlik"
+    },
+    {
+      "dosya": "medical-park-atakum-bina-cephe-giydirme.webp",
+      "baslik": "Medical Park Atakum",
+      "altyazi": "Bina Cephe Giydirme",
+      "alt": "Medical Park Atakum hastane binası dijital baskı cephe giydirme uygulaması",
+      "kategoriler": [
+        "cephe",
+        "baski"
+      ],
+      "etiketler": "medical park atakum hastane bina cephe giydirme vinil baski"
+    },
+    {
+      "dosya": "piazza-avm-dev-totem-tabela.webp",
+      "baslik": "Piazza AVM",
+      "altyazi": "Dev Totem Tabela",
+      "alt": "Piazza AVM Dev Totem Tabela Samsun",
+      "kategoriler": [
+        "totem"
+      ],
+      "etiketler": "piazza avm totem tabela dev yol kenari"
+    },
+    {
+      "dosya": "acil-giris-yonlendirme-totemi.webp",
+      "baslik": "Hastane Acil Girişi",
+      "altyazi": "Işıklı Yönlendirme Totemi",
+      "alt": "Hastane Acil Giriş Işıklı Yönlendirme Totemi",
+      "kategoriler": [
+        "yonlendirme",
+        "totem"
+      ],
+      "etiketler": "acil giris hastane yonlendirme totem isikli ok emergency 24 saat"
+    },
+    {
+      "dosya": "medibafra-hastanesi-resepsiyon-yonlendirme.webp",
+      "baslik": "Medibafra Hastanesi",
+      "altyazi": "Resepsiyon Yönlendirme",
+      "alt": "Medibafra Hastanesi resepsiyon zemin yönlendirme ve hasta kabul akışı uygulaması",
+      "kategoriler": [
+        "yonlendirme",
+        "fuar"
+      ],
+      "etiketler": "medibafra hastane resepsiyon zemin yonlendirme hasta kabul akis ic mekan bafra"
+    },
+    {
+      "dosya": "gerze-devlet-hastanesi-giris-takisi.webp",
+      "baslik": "Gerze Devlet Hastanesi",
+      "altyazi": "Giriş Takı & Kutu Harf",
+      "alt": "Gerze Devlet Hastanesi Giriş Takı ve Işıklı Kutu Harf",
+      "kategoriler": [
+        "kutu-harf"
+      ],
+      "etiketler": "gerze devlet hastanesi giris taki kutu harf isikli sinop"
+    },
+    {
+      "dosya": "dunyagoz-isikli-totem-tabela.webp",
+      "baslik": "Dünyagöz",
+      "altyazi": "Işıklı Totem",
+      "alt": "Dünyagöz Işıklı Totem Tabela Samsun",
+      "kategoriler": [
+        "totem"
+      ],
+      "etiketler": "dunyagoz goz hastanesi totem isikli"
+    },
+    {
+      "dosya": "btm-magazalari-isikli-pano-kutu-harf.webp",
+      "baslik": "BTM Mağazaları",
+      "altyazi": "Işıklı Pano ve Kutu Harf",
+      "alt": "BTM Mağazaları ışıklı kutu harf tabela ve arkadan aydınlatmalı ışıklı pano uygulaması",
+      "kategoriler": [
+        "pano",
+        "kutu-harf"
+      ],
+      "etiketler": "btm magazalari isikli pano kutu harf avm magaza tabela isikli reklam"
+    },
+    {
+      "dosya": "fatsa-ataturk-parki-modern-totem.webp",
+      "baslik": "Fatsa Atatürk Parkı",
+      "altyazi": "Özel Tasarım Totem",
+      "alt": "Ordu Fatsa Atatürk Parkı Özel Tasarım Modern Totem Tabela",
+      "kategoriler": [
+        "totem"
+      ],
+      "etiketler": "fatsa ordu ataturk parki modern totem ozel tasarim belediye"
+    },
+    {
+      "dosya": "espa-toz-boya-kutu-harf-tabela-cephe.webp",
+      "baslik": "ESPA Toz Boya",
+      "altyazi": "Kutu Harf Cephe Tabelası",
+      "alt": "Espa Toz Boya Samsun Sanayi Metal Kutu Harf Cephe Tabelası",
+      "kategoriler": [
+        "kutu-harf"
+      ],
+      "etiketler": "espa toz boya sanayi metal kutu harf cephe tabela"
+    },
+    {
+      "dosya": "anzel-egitim-kurumlari-isikli-totem-imalati.webp",
+      "baslik": "Anzel Eğitim Kurumları",
+      "altyazi": "Işıklı Totem İmalatı",
+      "alt": "Anzel Eğitim Kurumları ışıklı totem tabelasının Bafra atölyemizde kompozit gövde ve LED harflerle imalatı",
+      "kategoriler": [
+        "totem",
+        "imalat"
+      ],
+      "etiketler": "anzel egitim kurumlari isikli totem imalat atolye kompozit led okul dershane"
+    },
+    {
+      "dosya": "atakum-kompozit-totem-montaji.webp",
+      "baslik": "Atakum Totem Montajı",
+      "altyazi": "Kompozit Totem Kurulumu",
+      "alt": "Atakum'da kompozit kaplı totem tabelanın ekibimiz tarafından yerinde montajı",
+      "kategoriler": [
+        "totem",
+        "imalat"
+      ],
+      "etiketler": "atakum totem montaj kompozit kurulum ekip samsun"
     },
     {
       "dosya": "medibafra-hastanesi-baskili-silindir-pano.webp",
@@ -130,38 +244,6 @@
       "etiketler": "erdem suzen tarim zirai ilac tohum gubre cephe tabela vinil baski pano kabartma harf"
     },
     {
-      "dosya": "btm-magazalari-isikli-pano-kutu-harf.webp",
-      "baslik": "BTM Mağazaları",
-      "altyazi": "Işıklı Pano ve Kutu Harf",
-      "alt": "BTM Mağazaları ışıklı kutu harf tabela ve arkadan aydınlatmalı ışıklı pano uygulaması",
-      "kategoriler": [
-        "pano",
-        "kutu-harf"
-      ],
-      "etiketler": "btm magazalari isikli pano kutu harf avm magaza tabela isikli reklam"
-    },
-    {
-      "dosya": "medibafra-hastanesi-resepsiyon-yonlendirme.webp",
-      "baslik": "Medibafra Hastanesi",
-      "altyazi": "Resepsiyon Yönlendirme",
-      "alt": "Medibafra Hastanesi resepsiyon zemin yönlendirme ve hasta kabul akışı uygulaması",
-      "kategoriler": [
-        "yonlendirme",
-        "fuar"
-      ],
-      "etiketler": "medibafra hastane resepsiyon zemin yonlendirme hasta kabul akis ic mekan bafra"
-    },
-    {
-      "dosya": "espa-toz-boya-kutu-harf-tabela-cephe.webp",
-      "baslik": "ESPA Toz Boya",
-      "altyazi": "Kutu Harf Cephe Tabelası",
-      "alt": "Espa Toz Boya Samsun Sanayi Metal Kutu Harf Cephe Tabelası",
-      "kategoriler": [
-        "kutu-harf"
-      ],
-      "etiketler": "espa toz boya sanayi metal kutu harf cephe tabela"
-    },
-    {
       "dosya": "espa-toz-boya-kutu-harf-tabela-yakin.webp",
       "baslik": "ESPA Toz Boya",
       "altyazi": "Kutu Harf Yakın Çekim",
@@ -172,45 +254,15 @@
       "etiketler": "espa toz boya sanayi metal kutu harf cephe tabela yakin"
     },
     {
-      "dosya": "liv-hospital-paslanmaz-kutu-harf.webp",
-      "baslik": "Liv Hospital",
-      "altyazi": "Paslanmaz Kutu Harf",
-      "alt": "Liv Hospital Samsun Işıklı Kutu Harf Tabela",
+      "dosya": "anzel-egitim-kurumlari-totem-sevkiyati.webp",
+      "baslik": "Anzel Eğitim Kurumları",
+      "altyazi": "Totem Sevkiyatı",
+      "alt": "Anzel Eğitim Kurumları totem tabelasının montaj için kendi aracımızla sevkiyatı",
       "kategoriler": [
-        "kutu-harf"
+        "totem",
+        "imalat"
       ],
-      "etiketler": "liv hospital hastane paslanmaz kutu harf isikli saglik"
-    },
-    {
-      "dosya": "medibafra-hastanesi-cephe-giydirme.webp",
-      "baslik": "Medibafra Hastanesi",
-      "altyazi": "Cephe & Kutu Harf",
-      "alt": "Medibafra Hastanesi Cephe Giydirme ve Kutu Harf Uygulaması",
-      "kategoriler": [
-        "cephe",
-        "kutu-harf"
-      ],
-      "etiketler": "medibafra hastane cephe giydirme kompozit kutu harf bafra"
-    },
-    {
-      "dosya": "piazza-avm-dev-totem-tabela.webp",
-      "baslik": "Piazza AVM",
-      "altyazi": "Dev Totem Tabela",
-      "alt": "Piazza AVM Dev Totem Tabela Samsun",
-      "kategoriler": [
-        "totem"
-      ],
-      "etiketler": "piazza avm totem tabela dev yol kenari"
-    },
-    {
-      "dosya": "sinop-devlet-hastanesi-isikli-kutu-harf.webp",
-      "baslik": "Sinop Atatürk Devlet Hastanesi",
-      "altyazi": "Işıklı Kutu Harf",
-      "alt": "Sinop Atatürk Devlet Hastanesi Işıklı Kutu Harf Tabela",
-      "kategoriler": [
-        "kutu-harf"
-      ],
-      "etiketler": "sinop devlet hastanesi isikli kutu harf kirmizi led gece"
+      "etiketler": "anzel egitim kurumlari totem sevkiyat montaj arac"
     },
     {
       "dosya": "asarcik-spor-salonu-cati-kutu-harf.webp",
@@ -283,16 +335,6 @@
       "etiketler": "dijital baski branda vinil solvent makine afis mesh"
     },
     {
-      "dosya": "dunyagoz-isikli-totem-tabela.webp",
-      "baslik": "Dünyagöz",
-      "altyazi": "Işıklı Totem",
-      "alt": "Dünyagöz Işıklı Totem Tabela Samsun",
-      "kategoriler": [
-        "totem"
-      ],
-      "etiketler": "dunyagoz goz hastanesi totem isikli"
-    },
-    {
       "dosya": "aci-okullari-cam-giydirme-folyo.webp",
       "baslik": "Açı Eğitim Kurumları",
       "altyazi": "Cam Giydirme & One Way",
@@ -342,16 +384,6 @@
         "imalat"
       ],
       "etiketler": "montaj ekibi cati tabelasi avm yuksek irtifa vinc kurulum"
-    },
-    {
-      "dosya": "fatsa-ataturk-parki-modern-totem.webp",
-      "baslik": "Fatsa Atatürk Parkı",
-      "altyazi": "Özel Tasarım Totem",
-      "alt": "Ordu Fatsa Atatürk Parkı Özel Tasarım Modern Totem Tabela",
-      "kategoriler": [
-        "totem"
-      ],
-      "etiketler": "fatsa ordu ataturk parki modern totem ozel tasarim belediye"
     },
     {
       "dosya": "piazza-avm-cam-folyo-bilgilendirme.webp",
@@ -417,17 +449,6 @@
       "etiketler": "entek elektrik hes isikli kutu harf mavi kompozit duvar"
     },
     {
-      "dosya": "acil-giris-yonlendirme-totemi.webp",
-      "baslik": "Hastane Acil Girişi",
-      "altyazi": "Işıklı Yönlendirme Totemi",
-      "alt": "Hastane Acil Giriş Işıklı Yönlendirme Totemi",
-      "kategoriler": [
-        "yonlendirme",
-        "totem"
-      ],
-      "etiketler": "acil giris hastane yonlendirme totem isikli ok emergency 24 saat"
-    },
-    {
       "dosya": "yunus-evler-cinar-cati-kutu-harf.webp",
       "baslik": "Yunus Evler Çınar",
       "altyazi": "Çatı Kutu Harf",
@@ -446,16 +467,6 @@
         "fuar"
       ],
       "etiketler": "ozlem balli kaymak satis standi buffe isikli pano ozel tasarim"
-    },
-    {
-      "dosya": "gerze-devlet-hastanesi-giris-takisi.webp",
-      "baslik": "Gerze Devlet Hastanesi",
-      "altyazi": "Giriş Takı & Kutu Harf",
-      "alt": "Gerze Devlet Hastanesi Giriş Takı ve Işıklı Kutu Harf",
-      "kategoriler": [
-        "kutu-harf"
-      ],
-      "etiketler": "gerze devlet hastanesi giris taki kutu harf isikli sinop"
     },
     {
       "dosya": "ramsey-kip-magaza-cephe-giydirme.webp",
@@ -878,17 +889,6 @@
         "imalat"
       ],
       "etiketler": "akrilik pleksi brosurluk duvar ic mekan ofis katalogluk"
-    },
-    {
-      "dosya": "medical-park-atakum-bina-cephe-giydirme.webp",
-      "baslik": "Medical Park Atakum",
-      "altyazi": "Bina Cephe Giydirme",
-      "alt": "Medical Park Atakum hastane binası dijital baskı cephe giydirme uygulaması",
-      "kategoriler": [
-        "cephe",
-        "baski"
-      ],
-      "etiketler": "medical park atakum hastane bina cephe giydirme vinil baski"
     },
     {
       "dosya": "medical-park-billboard-reklam-panosu.webp",
